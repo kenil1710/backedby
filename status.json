@@ -1,18 +1,11 @@
 {
  "keeper": "0x8EF26fDc448E58BA9a3b7CE2e37FE67885c6756F",
- "started_at": "2026-12-09T05:40:06.257Z",
+ "started_at": "2026-12-09T11:57:21.143Z",
  "contracts": {},
- "finished_at": "2026-12-09T05:40:06.257Z",
+ "finished_at": "2026-12-09T11:57:21.144Z",
  "trigger": "schedule",
- "run_url": "https://github.com/kenil1710/backedby/actions/runs/48237714562",
+ "run_url": "https://github.com/kenil1710/backedby/actions/runs/48296555493",
  "history": [
-  {
-   "started_at": "2026-11-16T07:56:57.837Z",
-   "finished_at": "2026-11-16T07:56:57.837Z",
-   "trigger": "schedule",
-   "run_url": "https://github.com/kenil1710/backedby/actions/runs/43827378144",
-   "runs": {}
-  },
   {
    "started_at": "2026-11-16T18:27:49.114Z",
    "finished_at": "2026-11-16T18:27:49.114Z",
@@ -704,6 +697,13 @@
    "finished_at": "2026-12-09T05:40:06.257Z",
    "trigger": "schedule",
    "run_url": "https://github.com/kenil1710/backedby/actions/runs/48237714562",
+   "runs": {}
+  },
+  {
+   "started_at": "2026-12-09T11:57:21.143Z",
+   "finished_at": "2026-12-09T11:57:21.144Z",
+   "trigger": "schedule",
+   "run_url": "https://github.com/kenil1710/backedby/actions/runs/48296555493",
    "runs": {}
   }
  ]
